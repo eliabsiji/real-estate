@@ -97,7 +97,7 @@
             </section>
             <!-- /Slider -->
             <!-- Filter -->
-            <div class="flat-control-search abs">
+            {{-- <div class="flat-control-search abs">
                 <div class="container">
                     <div class="flat-tab flat-tab-form">
                         <ul class="nav-tab-form style-1 justify-content-center" role="tablist">
@@ -427,7 +427,7 @@
                         </div>
                     </div>
                 </div>
-            </div>
+            </div> --}}
             <!-- /Filter -->
             <!-- Service -->
             <section class="flat-spacing-service bg-primary-new">
